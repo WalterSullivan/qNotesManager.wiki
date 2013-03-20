@@ -1,5 +1,5 @@
-qNotesManager is an simple note-taking software.
-[![Main Window](images/mainwindow.png)](images/mainwindow.png "Main Window")
+qNotesManager is an simple note-taking software.  
+[![Main Window](wiki/images/mainwindow.png)](wiki/images/mainwindow.png "Main Window")  
 Features:
 * Format note text in WYSIWYG-editor;
 * Insert images, lists, tables;
